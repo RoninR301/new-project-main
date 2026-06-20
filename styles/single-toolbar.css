@@ -1,0 +1,93 @@
+.code-tools{
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+.code-tool-btn{
+  border:none;
+  outline:none;
+  cursor:pointer;
+  height:34px;
+  min-width:34px;
+  padding:0 12px;
+  border-radius:10px;
+  background:rgba(255,255,255,.05);
+  color:var(--text1);
+  border:1px solid var(--border);
+  transition:.2s;
+}
+
+.code-tool-btn:hover{
+  background:rgba(255,255,255,.08);
+}
+
+.code-tool-btn:active{
+  transform:scale(.96);
+}
+
+/* Save disabled by default */
+.save-btn{
+  opacity:1;
+  pointer-events:auto;
+}
+
+/* Save active after edit */
+.save-btn.is-dirty{
+  opacity:1;
+  pointer-events:auto;
+  color:var(--accent);
+  border-color:rgba(124,247,212,.35);
+  background:rgba(124,247,212,.10);
+}
+
+/* Copy animation */
+.copy-btn.copied{
+  color:var(--accent);
+  border-color:rgba(124,247,212,.35);
+  background:rgba(124,247,212,.10);
+}
+
+/* 3 dot button */
+.menu-btn{
+  width:34px;
+  min-width:34px;
+  padding:0;
+  font-size:18px;
+  font-weight:700;
+}
+
+/* dropdown */
+.code-menu{
+  position:absolute;
+  top:44px;
+  right:0;
+  min-width:190px;
+  border-radius:12px;
+  border:1px solid var(--border);
+  background:var(--bg1);
+  backdrop-filter:blur(12px);
+  box-shadow:var(--shadow);
+  overflow:hidden;
+  z-index:50;
+}
+
+.code-menu-item{
+  padding:12px 14px;
+  cursor:pointer;
+  color:var(--text1);
+  transition:.2s;
+}
+
+.code-menu-item:hover{
+  background:rgba(255,255,255,.05);
+}
+
+.code-menu-item.active{
+  color:var(--accent);
+  background:rgba(124,247,212,.10);
+}
+
+.code-head{
+  position:relative;
+}

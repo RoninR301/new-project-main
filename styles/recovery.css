@@ -1,0 +1,117 @@
+/* =========================
+   Recovery Card
+========================= */
+
+.recovery-grid{
+  display:grid;
+  gap:12px;
+}
+
+.recovery-item{
+  padding:14px;
+  border-radius:16px;
+
+  border:1px solid
+    rgba(255,255,255,.10);
+
+  background:
+    rgba(255,255,255,.03);
+
+  backdrop-filter:
+    blur(10px);
+
+  transition:.2s;
+}
+
+.recovery-item:active{
+  transform:translateY(1px);
+}
+
+.recovery-label{
+  font-size:12px;
+
+  color:
+    var(--text2);
+
+  margin-bottom:6px;
+
+  text-transform:
+    uppercase;
+
+  letter-spacing:
+    .08em;
+}
+
+.recovery-value{
+  font-size:15px;
+
+  color:
+    var(--text0);
+
+  font-weight:600;
+
+  word-break:
+    break-word;
+}
+
+/* =========================
+   Recovery Buttons
+========================= */
+
+.recovery-action{
+  min-height:52px;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  text-align:center;
+
+  cursor:pointer;
+
+  font-weight:600;
+}
+
+.recovery-action--reload{
+
+  border-color:
+    rgba(124,247,212,.30);
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(124,247,212,.16),
+      rgba(124,247,212,.06)
+    );
+}
+
+.recovery-action--clear{
+
+  border-color:
+    rgba(255,92,122,.25);
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(255,92,122,.12),
+      rgba(255,92,122,.05)
+    );
+}
+
+/* =========================
+   Mobile
+========================= */
+
+@media (max-width:600px){
+
+  .recovery-item{
+    padding:12px;
+  }
+
+  .recovery-value{
+    font-size:14px;
+  }
+
+}

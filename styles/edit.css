@@ -1,0 +1,317 @@
+.editor-page{
+height:100%;
+}
+
+.editor-toolbar{
+position:sticky;
+top:0;
+z-index:20;
+
+display:flex;
+align-items:center;
+gap:8px;
+
+padding:10px 12px;
+
+background:var(--bg1);
+
+border:1px solid var(--border);
+border-radius:14px;
+
+margin-bottom:10px;
+}
+
+.editor-file-name{
+flex:1;
+
+overflow:hidden;
+text-overflow:ellipsis;
+white-space:nowrap;
+
+font-size:13px;
+font-weight:600;
+
+color:var(--text0);
+}
+
+.editor-btn{
+width:42px;
+height:42px;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+border-radius:10px;
+
+border:1px solid var(--border);
+
+background:rgba(255,255,255,.05);
+
+color:var(--text0);
+
+cursor:pointer;
+
+transition:.25s;
+}
+
+.editor-btn:hover{
+transform:translateY(-1px);
+}
+
+.editor-btn:active{
+transform:scale(.97);
+}
+
+/* ==========================
+SAVE BUTTON
+========================== */
+
+.save-btn{
+opacity:.25;
+pointer-events:none;
+}
+
+.save-btn.active{
+opacity:1;
+pointer-events:auto;
+
+background:rgba(124,247,212,.15);
+
+border-color:var(--accent);
+
+color:var(--accent);
+}
+
+/* ==========================
+OPTIONS MENU
+========================== */
+
+.editor-options{
+margin-bottom:10px;
+
+border:1px solid var(--border);
+
+border-radius:12px;
+
+background:var(--bg1);
+
+overflow:hidden;
+}
+
+.editor-option{
+display:flex;
+align-items:center;
+gap:10px;
+
+padding:12px 14px;
+
+cursor:pointer;
+
+color:var(--text0);
+}
+
+.editor-option + .editor-option{
+border-top:1px solid var(--border);
+}
+
+.editor-option input{
+width:18px;
+height:18px;
+}
+
+/* ==========================
+SEARCH BAR
+========================== */
+
+.editor-search-bar{
+display:flex;
+gap:8px;
+
+padding:8px;
+
+margin-bottom:10px;
+
+border:1px solid var(--border);
+
+border-radius:12px;
+
+background:var(--bg1);
+}
+
+.editor-search-input{
+flex:1;
+
+height:38px;
+
+padding:0 12px;
+
+border:1px solid var(--border);
+
+border-radius:8px;
+
+background:#1e1e1e;
+
+color:#d4d4d4;
+
+outline:none;
+
+font-size:14px;
+}
+
+.editor-search-input:focus{
+border-color:var(--accent);
+}
+
+.editor-search-bar .editor-btn{
+width:48px;
+height:38px;
+}
+
+/* ==========================
+CODE AREA
+========================== */
+
+.editor-code-wrap{
+
+display:flex;
+align-items:stretch;
+
+border:1px solid var(--border);
+
+border-radius:14px;
+
+overflow:hidden;
+
+min-height:75vh;
+
+background:#1e1e1e;
+}
+
+.editor-container{
+flex:1;
+display:flex;
+min-width:0;
+position:relative;
+overflow:auto;
+max-width:100%;
+height:100%;
+}
+
+.editor-textarea{
+flex:1;
+width:auto;
+min-height:75vh;
+
+resize:none;
+
+border:none;
+outline:none;
+
+padding:16px;
+
+background:#1e1e1e;
+color:#d4d4d4;
+
+font-family:
+Consolas,
+Monaco,
+"Courier New",
+monospace;
+
+font-size:14px;
+line-height:1.6;
+
+tab-size:2;
+
+white-space: pre;
+word-break: normal;
+overflow-wrap: normal;
+
+overflow-x: auto;
+overflow-y: auto;
+}
+
+/* ==========================
+LIGHT MODE
+========================== */
+
+.editor-page.light .editor-code-wrap{
+background:#ffffff;
+}
+
+.editor-page.light .editor-textarea{
+background:#ffffff;
+color:#1f2328;
+}
+
+.editor-page.light .editor-toolbar{
+background:#ffffff;
+}
+
+.editor-page.light .editor-options{
+background:#ffffff;
+}
+
+/* ==========================
+MOBILE
+========================== */
+
+@media(max-width:768px){
+
+.editor-toolbar{
+gap:6px;
+padding:8px;
+}
+
+.editor-btn{
+width:38px;
+height:38px;
+font-size:14px;
+}
+
+.editor-file-name{
+font-size:12px;
+}
+
+.editor-textarea{
+font-size:13px;
+min-height:70vh;
+}
+
+}
+
+
+/* ==========================
+CODEMIRROR
+========================== */
+
+.CodeMirror{
+height:calc(100vh - 120px) !important;
+width:100%;
+font-size:12px;
+}
+
+.CodeMirror{
+background:#212121 !important;
+color:#EEFFFF !important;
+}
+
+.CodeMirror-gutters{
+background:#212121 !important;
+color:#545454 !important;
+border-right:1px solid #333 !important;
+}
+
+.CodeMirror-scroll{
+height:100%;
+}
+
+.editor-page.light .CodeMirror{
+background:#ffffff;
+color:#1f2328;
+}
+
+.editor-page.light .CodeMirror-gutters{
+background:#f5f5f5;
+}
